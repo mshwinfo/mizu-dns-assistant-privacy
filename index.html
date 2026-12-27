@@ -11,7 +11,7 @@ ul{padding-left:20px;margin:0}li{margin:6px 0}.d{color:#666;margin:0}a{color:#0e
 </style>
 </head>
 <body>
-<nav><a href="#zh-hant">繁體中文</a>・<a href="#zh-hans">简体中文</a></nav>
+<nav><a href="#zh-hant">繁體中文</a>・<a href="#zh-hans">简体中文</a>・<a href="#en">English</a></nav>
 <section lang="zh-Hant" id="zh-hant">
 <h1>謎之 DNS 隱私政策</h1>
 <p class="d">最後更新日期：2026-12-28</p>
@@ -131,6 +131,67 @@ ul{padding-left:20px;margin:0}li{margin:6px 0}.d{color:#666;margin:0}a{color:#0e
 <h2>联系方式</h2>
 <ul>
 <li>对本政策有疑问、意见或投诉，请发送邮件至 <a href="mailto:mizuhara@mshw.info">mizuhara@mshw.info</a>，我们会在 15 个工作日内回复并处理。</li>
+</ul>
+</section>
+<hr>
+<section lang="en" id="en">
+<h1>Mizu DNS Privacy Policy</h1>
+<p class="d">Last updated: 2026-12-28</p>
+<h2>Overview</h2>
+<ul>
+<li>Mizu DNS (&quot;the app&quot;) is a tool for switching DNS servers, provided by the individual developer mshw. This policy explains what data the app processes, why, and how you can control it.</li>
+<li>The app has no accounts, no ads, no third-party SDKs and no servers of its own. The developer does not receive any of your data.</li>
+<li>You are asked to agree to this policy when you first open the app. Until you agree, the app does not go online or start any feature.</li>
+</ul>
+<h2>Data sent from your phone</h2>
+<ul>
+<li><strong>DNS queries: when the app is on, the domain names that apps on your phone connect to (for example, example.com) are sent to the DNS provider you choose to obtain their IP addresses. Domain names may reveal which websites and services you use, so choose a provider you trust.</strong></li>
+<li><strong>IP address: when connecting, the DNS provider can see your network IP address. This is necessary for any internet connection.</strong></li>
+<li>If you set a backup DNS or parallel queries, the same query is also sent to those providers.</li>
+<li>Speed tests: when you open the app, open the DNS tab or tap the test button, the app looks up the fixed test domain example.com with every DNS server in the list. This contains none of your browsing activity.</li>
+<li>DoH and DoT are encrypted in transit. Plain DNS entered as an IP address is not encrypted, and network operators along the way may see your queries.</li>
+</ul>
+<h2>Built-in DNS providers</h2>
+<ul>
+<li>The built-in list includes Alibaba, Tencent, Guansheng, Google, Cloudflare and Quad9, and you can add your own. These services are run by their providers, which are not affiliated with the app. Some of their servers may be located outside your country or region.</li>
+<li>How each provider stores and uses query data is governed by its own privacy policy. Please see its official website.</li>
+</ul>
+<h2>Data that stays on your phone</h2>
+<ul>
+<li>Settings, custom DNS servers, domain rules and the bypass app list are stored in the app&#x27;s private storage and are deleted when you uninstall it.</li>
+<li>The query log (domain, result and time) and the DNS cache are kept only in memory. The log holds up to 1000 records. Both are cleared when you stop DNS or close the app, and are never written to a file.</li>
+<li>Exported backup files are saved where you choose. They contain your settings, custom DNS servers and rules, so please keep them safe.</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+<li>Network (INTERNET): to query DNS providers and test their speed.</li>
+<li>Network information (GET_NETWORK_INFO): to read the DNS addresses of the current network, so that queries sent to your carrier&#x27;s DNS can be handled by the DNS you choose. The addresses are used only on your phone.</li>
+<li>VPN: the system asks the first time you turn DNS on. The app uses it only to receive DNS queries on your phone. It is not a proxy and does not bypass network restrictions, and other traffic does not pass through the app.</li>
+<li>Notifications: the system asks the first time you turn DNS on or enable a related option. They are used only for disconnection alerts and the status notification. You can refuse, or turn them off at any time.</li>
+</ul>
+<h2>External links and clipboard</h2>
+<ul>
+<li>The Ko-fi and ECPay support links open third-party websites in your browser. Payment is handled by those sites; the app takes no part in it and does not learn about it.</li>
+<li>When you tap to copy an account number, the app only writes the JKOPAY account to the clipboard. It never reads your clipboard.</li>
+</ul>
+<h2>Your rights</h2>
+<ul>
+<li>Access and correction: settings, rules and the query log can be viewed in the app, and settings and rules can be changed there.</li>
+<li>Deletion: stopping DNS clears the query log. Uninstalling the app deletes all data it has stored.</li>
+<li>Withdrawing consent: tap &quot;Withdraw consent&quot; at the bottom of this page in the app. The app stops DNS and closes, and asks you again the next time you open it.</li>
+<li>Queries already sent to a DNS provider are held by that provider. Please contact the provider about them.</li>
+</ul>
+<h2>Minors</h2>
+<ul>
+<li>The app is not designed for children and does not knowingly collect personal information from minors. Minors should use it only with a guardian&#x27;s consent.</li>
+</ul>
+<h2>Changes to this policy</h2>
+<ul>
+<li>The date on this page is updated when the content changes. If a change affects how data is processed, the app asks for your consent again.</li>
+</ul>
+<h2>Contact</h2>
+<ul>
+<li>For questions, comments or complaints about this policy, please write to <a href="mailto:mizuhara@mshw.info">mizuhara@mshw.info</a>. We will reply and handle your request within 15 working days.</li>
 </ul>
 </section>
 </body>
